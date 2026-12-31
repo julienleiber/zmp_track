@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-24",
-  "generated": "2026-12-30T23:59:29.556703+00:00",
+  "date": "2026-12-29",
+  "generated": "2026-12-31T23:06:04.712426+00:00",
   "signal": "Expansion",
   "baa_aaa": 0.49,
-  "baa_date": "2026-12-24",
+  "baa_date": "2026-12-29",
   "gli_yoy": 13.7177,
   "gli_decel": false,
   "threshold": 1.3,
